@@ -1,0 +1,20 @@
+alerta,tipo,fecha,municipio
+AT 001-21,Estructural,7 de enero de 2021,Curillo
+AT 001-21,Estructural,7 de enero de 2021,San José del Fragua
+AT 001-21,Estructural,7 de enero de 2021,Solita
+AT 011-22,Inminencia,2 de mayo de 2022,Solano
+AT 019-23,Nacional (riesgo extremo),2023,San José del Fragua
+AT 019-23,Nacional (riesgo extremo),2023,Curillo
+AT 019-23,Nacional (riesgo extremo),2023,Solano
+AT 019-23,Nacional (riesgo alto),2023,Florencia
+IS 021-24,Informe de seguimiento,2024,Curillo
+IS 021-24,Informe de seguimiento,2024,San José del Fragua
+IS 021-24,Informe de seguimiento,2024,Solita
+AT 007-24,Estructural,18 de marzo de 2024,Florencia
+AT 007-24,Estructural,18 de marzo de 2024,Curillo
+AT 007-24,Estructural,18 de marzo de 2024,San José del Fragua
+AT 007-24,Estructural,18 de marzo de 2024,Solano
+AT 007-24,Estructural,18 de marzo de 2024,Solita
+AT 001-25,Estructural,21 de enero de 2025,Curillo
+AT 001-25,Estructural,21 de enero de 2025,San José del Fragua
+AT 001-25,Estructural,21 de enero de 2025,Solano
